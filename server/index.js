@@ -293,7 +293,7 @@ app.post('/api/payments/verify', async (req, res) => {
 
 app.get('/guides/:slug', (req, res, next) => {
   const proto = req.headers['x-forwarded-proto'] || req.protocol || 'https';
-  const host = req.headers['x-forwarded-host'] || req.get('host') || 'depositback.onrender.com';
+  const host = req.headers['x-forwarded-host'] || req.get('host') || 'depositback-ghyk.onrender.com';
   const html = renderSeoGuideHtml(req.params.slug, `${proto}://${host}`);
   if (!html) return next();
   trackEvent(req.sessionId, 'PAGE_HIT', { path: `/guides/${req.params.slug}`, source: 'seo_guide' });
@@ -312,8 +312,8 @@ if (fs.existsSync(DIST_DIR)) {
       const safePath = /^\/[A-Za-z0-9/_-]*$/.test(req.path || '') ? req.path : '/';
       let html = fs.readFileSync(indexHtmlPath, 'utf8');
       if (host) {
-        html = html.replace('content="https://depositback.onrender.com/"', `content="${proto}://${host}${safePath}"`);
-        html = html.replaceAll('https://depositback.onrender.com', `${proto}://${host}`);
+        html = html.replace('content="https://depositback-ghyk.onrender.com/"', `content="${proto}://${host}${safePath}"`);
+        html = html.replaceAll('https://depositback-ghyk.onrender.com', `${proto}://${host}`);
       }
       res.setHeader('Content-Type', 'text/html; charset=utf-8');
       res.send(injectCloudflareBeacon(html));
