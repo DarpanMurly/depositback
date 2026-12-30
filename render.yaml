@@ -1,0 +1,36 @@
+services:
+  - type: web
+    name: depositback
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: "5190"
+      - key: SUPPORT_EMAIL
+        value: support@depositback.io
+      - key: ADMIN_SECRET
+        generateValue: true
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: RAZORPAY_KEY_ID
+        sync: false
+      - key: RAZORPAY_KEY_SECRET
+        sync: false
+      - key: PAYPAL_CLIENT_ID
+        sync: false
+      - key: PAYPAL_CLIENT_SECRET
+        sync: false
+      - key: DODO_PAYMENTS_API_KEY
+        sync: false
+      - key: DODO_PRODUCT_ID
+        value: pdt_0Nv9l7ydyevl2PccrUiLo
+      - key: STRIPE_SECRET_KEY
+        sync: false
+      - key: SUPABASE_URL
+        value: https://twypwpbytskhbpexsiju.supabase.co
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false

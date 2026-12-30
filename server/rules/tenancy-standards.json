@@ -1,0 +1,42 @@
+{
+  "rulesVersion": "2026.12-depositback-us-india",
+  "lastReviewedAt": "2026-12-30",
+  "states": {
+    "US_CA": {
+      "name": "California (Cal. Civ. Code § 1950.5)",
+      "deadlineDays": 21,
+      "multiplier": 3,
+      "note": "100% deposit + up to 2x statutory bad-faith damages (3x total!)"
+    },
+    "US_NY": {
+      "name": "New York (NY GOL § 7-108)",
+      "deadlineDays": 14,
+      "multiplier": 3,
+      "note": "Missing 14-day itemized statement forfeits ALL deduction rights + up to 2x punitive damages!"
+    },
+    "US_TX": {
+      "name": "Texas (Tex. Prop. Code § 92.109)",
+      "deadlineDays": 30,
+      "multiplier": 3,
+      "note": "3x withheld amount + $100 statutory penalty + attorney fees"
+    },
+    "US_MA": {
+      "name": "Massachusetts (M.G.L. c. 186 § 15B)",
+      "deadlineDays": 30,
+      "multiplier": 3,
+      "note": "Mandatory 3x treble damages + 5% interest + attorney fees"
+    },
+    "US_OTHER": {
+      "name": "US General State Rule (IL/WA/CO/FL)",
+      "deadlineDays": 30,
+      "multiplier": 2,
+      "note": "2x–3x statutory penalty for wrongful withholding or unitemized deductions"
+    },
+    "INDIA_MTA": {
+      "name": "India Model Tenancy Act 2021 s.11 & Consumer Protection Act 2019",
+      "deadlineDays": 1,
+      "multiplier": 1,
+      "note": "2-month cap, handover-day refund, no normal wear-and-tear painting deductions without GST invoices + 12%–18% interest"
+    }
+  }
+}
